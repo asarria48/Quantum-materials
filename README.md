@@ -1,2 +1,2 @@
 # Quantum-materials
-Repository for the Quantum materials school, using Kwant
+Repository for the quantum materials' school, using Kwant
